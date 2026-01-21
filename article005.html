@@ -1,0 +1,217 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>OnTime | 005</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/logo_library/LogoWhite.png">
+
+    <link rel="stylesheet" href="./assets/css/main.css">
+</head>
+
+<body class="">
+    <header>
+        <div>
+            <a href="index.html">
+                <img src="./assets/images/logo_library/LogoWhite.png" alt="logo" class="header-logo">
+            </a>
+        </div>
+
+        <nav>
+            <ul class="header-list">
+                <li class="list-item">
+                    <a href="index.html" class="list-link">Home</a>
+                </li>
+                <li class="list-item">
+                    <a href="articlesAlbum.html" class="list-link">Articles</a>
+                </li>
+                <li class="list-item">
+                    <a href="faq.html" class="list-link">F.A.Q.</a>
+                </li>
+                <li class="list-item">
+                    <a href="contact.html" class="list-link">Contact us</a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="align-header-buttons">
+            <button class="list-button" id="list-button" onclick="toggleList()">
+                <img src="./assets/images/icons_library/x-mark-64.png" class="icon close-icon" style="display: none;">
+                <img src="./assets/images/icons_library/list-2-64.png" class="icon open-icon">
+            </button>
+
+            <button class="light-dark-button" onclick="toggleTheme()">
+                <img src="./assets/images/icons_library/moon-4-64.png" class="icon">
+                <img src="./assets/images/icons_library/sun-3-64.png" class="icon">
+            </button>
+
+            <button class="sign-in-button" onclick="error_message()">Sign in</button>
+        </div>
+
+        <div class="dropdown-menu" id="dropdownMenu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="articlesAlbum.html">Articles</a></li>
+                <li><a href="faq.html">F.A.Q.</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+                <li><a href="#">Sign In</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <div class="main main-article">
+        <div class="article-header">
+            <h1>GPT 4.5: The $150 Million Disappointment</h1>
+            <h5>28/02/2025</h5>
+            <div class="img-container"><img src="./assets/images/backgrounds_library/img (16).jpg"></div>
+        </div>
+
+        <div class="article-body">
+            <p><b>OpenAI</b> just dropped <b>GPT 4.5</b>—the most expensive AI model ever—and the reaction has been…
+                crickets. No benchmark-crushing, no mind-blowing capabilities, just slightly better vibes. Even <b>Sam
+                    Altman</b> skipped the launch (priorities: newborn > AI hype), leaving interns to demo what’s
+                essentially GPT-4 with a personality patch and a massive price tag.</p>
+
+            <h2>The Cold Hard Facts</h2>
+            <ul>
+                <li><b>Pricing insanity:</b> $150 per million output tokens (that’s 5x Claude’s cost)</li>
+                <li><b>Pro-tier only:</b> Locked behind a $200/month paywall</li>
+                <li><b>Still kinda dumb:</b> It confidently miscounts letters in words like “Llanfairpwllgwyngyll”
+                    (Answer: “Uh… 3?”)</li>
+            </ul>
+
+            <p>The model’s shortcomings read like a comedy set: basic tasks like letter-counting? Still broken.
+                Self-awareness? MIA. And while OpenAI touts “reduced hallucinations,” it still makes enough silly
+                mistakes to remind you this thing isn’t sentient—it’s just very expensive autocomplete.</p>
+
+            <p>And the real kicker? On <b>coding benchmarks</b>, GPT 4.5 performs <i>worse</i> than smaller models like
+                DeepSeek... all while costing hundreds of times more. It's like paying for a Ferrari and getting a used
+                Prius with Bluetooth.</p>
+
+            <h2>The Bigger Problem</h2>
+            <p>This was supposed to be the next step toward AGI. Instead, it’s a <b>sigmoid of sorrow</b>—proof that
+                we’re bumping into the ceiling of brute-force scaling. Even OpenAI’s messaging has changed, with Altman
+                now pitching <b>GPT-5</b> as a “smart router” rather than the key to humanity’s next era. Vibes are
+                down, expectations are tempered, and the singularity is on snooze.</p>
+
+            <h2>Meanwhile, the AI Race Heats Up</h2>
+            <p>Betting markets are now favoring <b>xAI’s Grok</b> as the next breakout model, and OpenAI’s left
+                scrambling to justify its billion-dollar fundraising efforts. Ironically, this plateau could be good
+                news for developers: AI remains an <b>assistant</b>, not a replacement. For those still trying to level
+                up their understanding, sponsors like <b>Brilliant</b> offer a more productive route than waiting for
+                GPT-5 to magically figure it all out.</p>
+
+            <h2>Final Thought</h2>
+            <p>We were promised robot warlords. We got a very expensive chatbot. The <b>AI winter</b> isn’t coming—just
+                a long, slow drizzle of underwhelming releases. Reality check: it's not the singularity, it’s just
+                another Tuesday in tech.</p>
+        </div>
+
+        <div class="reference-vid">
+            <h1>Reference:</h1>
+            <iframe src="https://www.youtube.com/embed/FW2XOIxaNqg?si=Ev23-lw09cneagCL" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+            <br><br>
+            <h5>All credit goes to the author (Fireship).</h5>
+        </div>
+    </div>
+
+    <footer>
+        <div class="company-data">
+            <a href="index.html">
+                <img src="./assets/images/logo_library/LogoText.png" class="footer-logo">
+            </a>
+            <p>
+                OnTime is a non-profit project aiming at popularizing science topics,
+                that may seem too complicated to general masses. We provide a library of educational articles and
+                news in an entertaining way.
+            </p>
+
+            <ul class="social-media">
+                <li class="list-item">
+                    <a href="#"><img src="./assets/images/icons_library/social1.png" class="icon"></a>
+                </li>
+                <li class="list-item">
+                    <a href="#"><img src="./assets/images/icons_library/social2.png" class="icon"></a>
+                </li>
+                <li class="list-item">
+                    <a href="#"><img src="./assets/images/icons_library/social3.png" class="icon"></a>
+                </li>
+                <li class="list-item">
+                    <a href="#"><img src="./assets/images/icons_library/social4.png" class="icon"></a>
+                </li>
+            </ul>
+
+            <span class="copyright-notice">&copy;2023 OnTime. All rights reserved.</span>
+        </div>
+
+        <div class="footer-list-div">
+            <h6 class="footer-title">Categories</h6>
+
+            <ul class="footer-list list">
+                <li class="list-item">
+                    Physics
+                </li>
+                <li class="list-item">
+                    Nature and Biology
+                </li>
+                <li class="list-item">
+                    Space
+                </li>
+                <li class="list-item">
+                    Technology
+                </li>
+                <li class="list-item">
+                    AI industry
+                </li>
+            </ul>
+        </div>
+
+        <div class="footer-list-div">
+            <h6 class="footer-title">Useful links</h6>
+
+            <ul class="footer-list">
+                <li class="list-item">
+                    <a href="#" class="list-link">Back on top</a>
+                </li>
+                <li class="list-item">
+                    <a href="index.html" class="list-link">Home</a>
+                </li>
+                <li class="list-item">
+                    <a href="contact.html" class="list-link">Contact us</a>
+                </li>
+                <li class="list-item">
+                    <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" class="list-link">Secret Button</a>
+                </li>
+            </ul>
+        </div>
+
+        <div class="footer-list-div">
+            <h6 class="footer-title">Project Info</h6>
+
+            <ul class="footer-list">
+                <li class="list-item">
+                    <a href="faq.html" class="list-link">F.A.Q</a>
+                </li>
+                <li class="list-item">
+                    <button class="list-link" onclick="author_message()">Author</button>
+                </li>
+                <li class="list-item">
+                    <a href="resources.html" class="list-link">Resources</a>
+                </li>
+                <li class="list-item">
+                    <button class="list-link" onclick="notice_message()">Copyright-notice</button>
+                </li>
+            </ul>
+        </div>
+        </div>
+    </footer>
+
+    <script src="./assets/js/darkmode.js"></script>
+    <script src="./assets/js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,293 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>OnTime | Home</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/logo_library/LogoWhite.png">
+
+    <link rel="stylesheet" href="./assets/css/main.css">
+</head>
+
+<body class="">
+    <header>
+        <div>
+            <a href="index.html">
+                <img src="./assets/images/logo_library/LogoWhite.png" alt="logo" class="header-logo">
+            </a>
+        </div>
+
+        <nav>
+            <ul class="header-list">
+                <li class="list-item">
+                    <a href="index.html" class="list-link current">Home</a>
+                </li>
+                <li class="list-item">
+                    <a href="articlesAlbum.html" class="list-link">Articles</a>
+                </li>
+                <li class="list-item">
+                    <a href="faq.html" class="list-link">F.A.Q.</a>
+                </li>
+                <li class="list-item">
+                    <a href="contact.html" class="list-link">Contact us</a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="align-header-buttons">
+            <button class="list-button" id="list-button" onclick="toggleList()">
+                <img src="./assets/images/icons_library/x-mark-64.png" class="icon close-icon" style="display: none;">
+                <img src="./assets/images/icons_library/list-2-64.png" class="icon open-icon">
+            </button>
+
+            <button class="light-dark-button" onclick="toggleTheme()">
+                <img src="./assets/images/icons_library/moon-4-64.png" class="icon">
+                <img src="./assets/images/icons_library/sun-3-64.png" class="icon">
+            </button>
+
+            <button class="sign-in-button" onclick="error_message()">Sign in</button>
+        </div>
+
+        <div class="dropdown-menu" id="dropdownMenu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="articlesAlbum.html">Articles</a></li>
+                <li><a href="faq.html">F.A.Q.</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+                <li><a href="#">Sign In</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <div class="main">
+        <div class="slider-container">
+            <div class="slider-wraper">
+                <div class="slider">
+                    <div class="slide" id="slide1">
+                        <div class="slide-text">
+                            <img src="./assets/images/logo_library/LogoWhite.png" alt="logo" class="slide-logo">
+                            <br><br>
+                            <h2>OnTime - Who are we?</h2>
+                            <br>
+                            <p>
+                                OnTime is a non-profit project aiming at popularizing science topics, that may seem too
+                                complicated to general masses. We provide a library of educational articles and news in
+                                an entertaining way. Our main goal is to educate young people on subjects that may seem
+                                complicated or boring due to their complexity. We, however, think that if these topics
+                                are explained and presented meaningfully, people wil give interess to them.
+                            </p>
+                        </div>
+                        <img src="./assets/images/backgrounds_library/img (17).jpg" />
+                        <div class="slide-overlay"></div>
+                    </div>
+                    <div class="slide" id="slide2">
+                        <div class="slide-text">
+                            <h2>Articles</h2>
+                            <br>
+                            <p>
+                                We offer articles that simplify a wide range of scientific topics. To achieve this, we
+                                curate content through video publications, research articles, talks, and lectures from
+                                trusted partners. Additionally, we encourage regular users to contribute by submitting
+                                their own articles via email, helping to shape the future of this project and leave a
+                                lasting impact. Join us in advancing OnTime and spreading the knowledge of science!
+                            </p>
+                            <br><br><br>
+                        </div>
+                        <img src="./assets/images/backgrounds_library/img (16).jpg" />
+                        <div class="slide-overlay"></div>
+                    </div>
+                    <div class="slide" id="slide3">
+                        <div class="slide-text">
+                            <h2>Become part of OnTime</h2>
+                            <br>
+                            <p>
+                                By being part of OnTime, you're not just accessing knowledge—you're contributing to a
+                                global movement. Every article, every submission, and every shared idea helps build a
+                                more informed world. Together, we can create a space where science thrives, grows, and
+                                inspires. Be a part of the change and help us make a difference!
+                            </p>
+                            <br><br><br>
+                        </div>
+                        <img src="./assets/images/backgrounds_library/img (19).jpg" />
+                        <div class="slide-overlay"></div>
+                    </div>
+                </div>
+                <div class="slider-nav">
+                    <a href="#slide1"></a>
+                    <a href="#slide2"></a>
+                    <a href="#slide3"></a>
+                </div>
+            </div>
+        </div>
+
+        <br><br>
+        <h1 class="popular-articles-heading">Popular Articles</h1>
+
+        <div class="article-wraper">
+
+            <div class="card" data-name="techno">
+                <div class="header-image-container">
+                    <img src="./assets/images/backgrounds_library/img (20).jpg">
+                </div>
+                <div class="content">
+                    <div class="text-content">
+                        <h2>New State of Matter</h2>
+                        <p>
+                            Microsoft claims to have dicovered a new state of matter for their Quantum Computer, but how
+                            true is their claim?
+                        </p>
+                    </div>
+
+                    <div class="row">
+                        <a href="article001.html" class="read-more">Read more</a>
+                        <div class="icon-container techno-color">
+                            <img src="./assets/images/icons_library/icon4.png" class="icon">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card" data-name="ai">
+                <div class="header-image-container">
+                    <img src="./assets/images/backgrounds_library/img (19).jpg">
+                </div>
+                <div class="content">
+                    <div class="text-content">
+                        <h2>Llama 4: When Hype Collides With Reality</h2>
+                        <p>
+                            Llama 4 - wishful thinking, or new breakthrough in the AI field?
+                        </p>
+                    </div>
+
+                    <div class="row">
+                        <a href="article004.html" class="read-more">Read more</a>
+                        <div class="icon-container ai-color">
+                            <img src="./assets/images/icons_library/icon5.png" class="icon">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card" data-name="nature">
+                <div class="header-image-container">
+                    <img src="./assets/images/backgrounds_library/img (21).png">
+                </div>
+                <div class="content">
+                    <div class="text-content">
+                        <h2>The Return of the Dire Wolf</h2>
+                        <p>
+                            Scientists have managed to "resurrect" the extinct species of dire wolves. Is there hope to
+                            revive other extinct species?
+                        </p>
+                    </div>
+
+                    <div class="row">
+                        <a href="article003.html" class="read-more">Read more</a>
+                        <div class="icon-container nature-color">
+                            <img src="./assets/images/icons_library/icon2.png" class="icon ">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <div class="company-data">
+            <a href="index.html">
+                <img src="./assets/images/logo_library/LogoText.png" class="footer-logo">
+            </a>
+            <p>
+                OnTime is a non-profit project aiming at popularizing science topics,
+                that may seem too complicated to general masses. We provide a library of educational articles and
+                news in an entertaining way.
+            </p>
+
+            <ul class="social-media">
+                <li class="list-item">
+                    <a href="#"><img src="./assets/images/icons_library/social1.png" class="icon"></a>
+                </li>
+                <li class="list-item">
+                    <a href="#"><img src="./assets/images/icons_library/social2.png" class="icon"></a>
+                </li>
+                <li class="list-item">
+                    <a href="#"><img src="./assets/images/icons_library/social3.png" class="icon"></a>
+                </li>
+                <li class="list-item">
+                    <a href="#"><img src="./assets/images/icons_library/social4.png" class="icon"></a>
+                </li>
+            </ul>
+
+            <span class="copyright-notice">&copy;2023 OnTime. All rights reserved.</span>
+        </div>
+
+        <div class="footer-list-div">
+            <h6 class="footer-title">Categories</h6>
+
+            <ul class="footer-list list">
+                <li class="list-item">
+                    Physics
+                </li>
+                <li class="list-item">
+                    Nature and Biology
+                </li>
+                <li class="list-item">
+                    Space
+                </li>
+                <li class="list-item">
+                    Technology
+                </li>
+                <li class="list-item">
+                    AI industry
+                </li>
+            </ul>
+        </div>
+
+        <div class="footer-list-div">
+            <h6 class="footer-title">Useful links</h6>
+
+            <ul class="footer-list">
+                <li class="list-item">
+                    <a href="#" class="list-link">Back on top</a>
+                </li>
+                <li class="list-item">
+                    <a href="index.html" class="list-link">Home</a>
+                </li>
+                <li class="list-item">
+                    <a href="contact.html" class="list-link">Contact us</a>
+                </li>
+                <li class="list-item">
+                    <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" class="list-link">Secret Button</a>
+                </li>
+            </ul>
+        </div>
+
+        <div class="footer-list-div">
+            <h6 class="footer-title">Project Info</h6>
+
+            <ul class="footer-list">
+                <li class="list-item">
+                    <a href="faq.html" class="list-link">F.A.Q</a>
+                </li>
+                <li class="list-item">
+                    <button class="list-link" onclick="author_message()">Author</button>
+                </li>
+                <li class="list-item">
+                    <a href="resources.html" class="list-link">Resources</a>
+                </li>
+                <li class="list-item">
+                    <button class="list-link" onclick="notice_message()">Copyright-notice</button>
+                </li>
+            </ul>
+        </div>
+        </div>
+    </footer>
+
+    <script src="./assets/js/darkmode.js"></script>
+    <script src="./assets/js/main.js"></script>
+</body>
+
+</html>
